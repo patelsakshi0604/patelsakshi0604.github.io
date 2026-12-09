@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Patel | ePortfolio</title>
+  <meta name="description" content="ePortfolio of Sakshi Patel, Master of Engineering student in Applied Data Science at the University of Victoria. AI/ML, LLM automation and full-stack projects, artifacts and reflections.">
+  <meta property="og:title" content="Sakshi Patel | ePortfolio">
+  <meta property="og:description" content="AI/ML, LLM automation and full-stack projects, with artifacts and reflections on what I learned.">
+  <meta property="og:image" content="assets/img/sharebite-home.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%235f8a77'/><text x='32' y='41' font-family='Arial' font-weight='700' font-size='24' fill='white' text-anchor='middle'>SP</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm-3 11.5V14l-3-3 4-3 2 3h2"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Sakshi Patel, back to top"><span class="brand-mark">SP</span>Sakshi Patel</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#projects">Projects</a>
+      <a href="#artifacts">Artifacts</a>
+      <a href="#reflection">Reflection</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- =============== HERO =============== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">ePortfolio · Applied Data Science · UVic</p>
+          <h1>Hi, I'm Sakshi. I build <em>AI that does real work</em> for people.</h1>
+          <p class="lead">I'm a Master of Engineering student in Applied Data Science at the University of Victoria. I work across machine learning, LLM-powered automation and full-stack web development, and I care most about building things people actually use.</p>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="#projects">See my projects <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line" href="https://www.linkedin.com/in/sakshi-patel-912b93288" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a class="btn btn-line" href="https://github.com/patelsakshi0604" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+            <a class="btn btn-line" href="mailto:patelsakshi0604@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="portrait-frame">
+            <!-- To show your photo: save it as assets/img/profile.jpg, then replace the line below with
+                 <img src="assets/img/profile.jpg" alt="Portrait of Sakshi Patel"> -->
+            <span class="monogram" role="img" aria-label="Sakshi Patel">SP</span>
+          </div>
+          <div class="portrait-note"><span class="dot"></span>Open to AI/ML co-op and internship roles</div>
+        </div>
+      </div>
+
+      <div class="purpose reveal">
+        <div class="purpose-icon"><svg aria-hidden="true"><use href="#i-compass"/></svg></div>
+        <div>
+          <h2>My purpose</h2>
+          <blockquote>
+            I want to turn messy data and repetitive work into tools that <strong>give people their time back</strong>, whether that is a team answering customers faster, a city predicting where rides are needed, or a community kitchen receiving food that would otherwise be thrown away.
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="facts reveal">
+        <div class="fact"><span>Based in</span><strong>Victoria, BC, Canada</strong></div>
+        <div class="fact"><span>Studying</span><strong>MEng, Applied Data Science</strong></div>
+        <div class="fact"><span>Focus</span><strong>AI/ML, LLM apps, full-stack</strong></div>
+        <div class="fact"><span>Off the clock</span><strong>Cycling, photography, travel</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== ABOUT =============== -->
+  <section class="block alt" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num">01 · About me</span>
+        <h2>From curious IT student to AI builder</h2>
+        <p>A short story of where I come from, what I do, and what keeps me going.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I grew up and studied in Anand, Gujarat, and completed my Bachelor of Technology in Information Technology at G. H. Patel College of Engineering &amp; Technology. Programming started as coursework, but it became a habit once I saw how a few lines of code could save someone an hour of manual work.</p>
+          <p>Through two internships, one in data science and machine learning and one in full-stack web development, I learned that good software is not only about clever models. It also needs clean data, a clear interface and code that other people can maintain.</p>
+          <p>Today I'm continuing that journey at the University of Victoria, where I study applied data science and work as a marker for an undergraduate engineering course. My current interest is agentic AI: systems that use large language models to complete multi-step tasks reliably and know when to ask a human for help.</p>
+        </div>
+        <div class="values reveal">
+          <div class="value">
+            <div class="value-icon"><svg aria-hidden="true"><use href="#i-search"/></svg></div>
+            <div><h3>Curious first</h3><p>I learn fastest by building, testing and asking why something works.</p></div>
+          </div>
+          <div class="value">
+            <div class="value-icon"><svg aria-hidden="true"><use href="#i-tool"/></svg></div>
+            <div><h3>Useful over flashy</h3><p>I judge a project by whether it solves a real problem for a real person.</p></div>
+          </div>
+          <div class="value">
+            <div class="value-icon"><svg aria-hidden="true"><use href="#i-users"/></svg></div>
+            <div><h3>Better together</h3><p>Coordinating people taught me that clear communication matters as much as code.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== JOURNEY =============== -->
+  <section class="block" id="journey">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num">02 · Journey</span>
+        <h2>Education, work and giving back</h2>
+        <p>My education, employment history, volunteer roles and extracurricular learning.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="reveal">
+          <h3 class="col-title"><svg aria-hidden="true"><use href="#i-cap"/></svg>Education</h3>
+          <ol class="timeline">
+            <li class="current">
+              <span class="when">Sep 2026 – present</span>
+              <h3>Master of Engineering, Applied Data Science</h3>
+              <p class="where">University of Victoria · Victoria, BC</p>
+            </li>
+            <li>
+              <span class="when">Sep 2022 – May 2026</span>
+              <h3>Bachelor of Technology, Information Technology</h3>
+              <p class="where">G. H. Patel College of Engineering &amp; Technology, Charutar Vidya Mandal University · Vallabh Vidyanagar, Gujarat</p>
+            </li>
+            <li>
+              <span class="when">Jun 2020 – Mar 2022</span>
+              <h3>Higher Secondary Certificate · 72.4%</h3>
+              <p class="where">Kasturba Kanya Vidyalaya, Charotar Education Society · Anand, Gujarat</p>
+            </li>
+            <li>
+              <span class="when">Mar 2020</span>
+              <h3>Secondary School Certificate · 85.89%</h3>
+              <p class="where">Sardar Patel High School · Boriavi, Anand, Gujarat</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="reveal">
+          <h3 class="col-title"><svg aria-hidden="true"><use href="#i-briefcase"/></svg>Employment</h3>
+          <ol class="timeline">
+            <li class="current">
+              <span class="when">Fall 2026 – present</span>
+              <h3>Marker (Teaching Assistant), ECE 255</h3>
+              <p class="where">University of Victoria</p>
+              <p class="desc">Mark assignments for an undergraduate engineering course and give students clear, consistent feedback.</p>
+            </li>
+            <li>
+              <span class="when">Jan 2026 – Apr 2026</span>
+              <h3>Full-Stack Web Developer Intern</h3>
+              <p class="where">Weavolve Solutions</p>
+              <p class="desc">Built and improved web application features across the front end and the back end.</p>
+            </li>
+            <li>
+              <span class="when">May 2025 – Jun 2025</span>
+              <h3>Data Science &amp; Machine Learning Summer Intern</h3>
+              <p class="where">Brainybeam Info-Tech Pvt. Ltd.</p>
+              <p class="desc">Worked with real datasets in Python: cleaning data, exploring it and training machine learning models.</p>
+            </li>
+          </ol>
+
+          <h3 class="col-title" style="margin-top:2.4rem"><svg aria-hidden="true"><use href="#i-heart"/></svg>Volunteer experience</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Jan 2025 – 2026</span>
+              <h3>Departmental Placement Coordinator</h3>
+              <p class="where">Training &amp; Placement Cell, GCET</p>
+              <p class="desc">Connected students in my department with campus placement drives and kept recruiters, faculty and students informed.</p>
+            </li>
+            <li>
+              <span class="when">Mar 2024 – 2026</span>
+              <h3>Member</h3>
+              <p class="where">Computer Society of India, GCET Student Branch</p>
+            </li>
+            <li>
+              <span class="when">Oct 2023 – Jun 2024</span>
+              <h3>Technical Team Sub-Core</h3>
+              <p class="where">AICTE IDEA Lab, GCET</p>
+              <p class="desc">Supported hands-on technical activities in the lab, including Arduino and embedded systems work.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="extra-grid">
+        <div class="panel reveal">
+          <h3><svg aria-hidden="true"><use href="#i-award"/></svg>Certifications &amp; extracurricular learning</h3>
+          <ul class="cert-list">
+            <li><div>Introduction to Cloud Computing<small>IIT Kharagpur · NPTEL</small></div><time>Apr 2025</time></li>
+            <li><div>Introduction to the Internet of Things and Embedded Systems<small>University of California · Coursera</small></div><time>Apr 2025</time></li>
+            <li><div>Core Java Specialization<small>LearnQuest · Coursera</small></div><time>Apr 2024</time></li>
+            <li><div>Networking in Google Cloud<small>Google Cloud · Coursera</small></div><time>Apr 2024</time></li>
+            <li><div>Successful Presentation<small>University of Colorado Boulder · Coursera</small></div><time>Apr 2024</time></li>
+            <li><div>Linux and Shell Commands<small>IBM · Coursera</small></div><time>Mar 2024</time></li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3><svg aria-hidden="true"><use href="#i-star"/></svg>Skills</h3>
+          <div class="skill-groups">
+            <div><h4>Languages</h4><div class="chips"><span class="chip sage">Python</span><span class="chip sage">Java</span><span class="chip sage">C/C++</span><span class="chip sage">C#</span><span class="chip sage">JavaScript</span><span class="chip sage">PHP</span></div></div>
+            <div><h4>AI &amp; data</h4><div class="chips"><span class="chip">TensorFlow/Keras</span><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">RAG</span><span class="chip">n8n</span><span class="chip">Hugging Face</span></div></div>
+            <div><h4>Web &amp; tools</h4><div class="chips"><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">.NET / Razor</span><span class="chip">MySQL</span><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">Arduino</span></div></div>
+            <div><h4>Professional</h4><div class="chips"><span class="chip clay">Leadership</span><span class="chip clay">Coordination</span><span class="chip clay">Documentation</span><span class="chip clay">Presentations</span></div></div>
+          </div>
+          <h4 style="font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:1.4rem 0 .5rem">Interests</h4>
+          <div class="interests">
+            <div class="interest"><svg aria-hidden="true"><use href="#i-bike"/></svg><strong>Cycling</strong><span>clears my head</span></div>
+            <div class="interest"><svg aria-hidden="true"><use href="#i-camera"/></svg><strong>Photography</strong><span>noticing details</span></div>
+            <div class="interest"><svg aria-hidden="true"><use href="#i-plane"/></svg><strong>Travel</strong><span>new perspectives</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== PROJECTS =============== -->
+  <section class="block alt" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num">03 · Projects</span>
+        <h2>Industry and academic projects</h2>
+        <p>Each project shows the objective, what I did, the measurable outcome and the ability I gained.</p>
+      </div>
+
+      <article class="project reveal">
+        <div class="project-media"><img src="assets/img/ride-actual-vs-predicted.jpg" alt="Chart comparing actual and predicted ride demand and surge pricing for one week" loading="lazy"></div>
+        <div>
+          <span class="project-type">Academic project · Deep learning</span>
+          <h3>Smart Ride Prediction System</h3>
+          <div class="chips"><span class="chip">Python</span><span class="chip">TensorFlow/Keras</span><span class="chip">Pandas</span><span class="chip">Scikit-learn</span></div>
+          <div class="osa">
+            <div><h4>Objective</h4><p>Predict hourly ride demand and surge pricing for city zones, similar to Ola or Uber, from historical trip data.</p></div>
+            <div><h4>What I did</h4><p>Cleaned and explored a year of hourly data, engineered time, weather and demand-history features, and compared a baseline with three neural network designs on a time-based split.</p></div>
+            <div><h4>Outcome</h4><p>The final multi-output network reached <span class="metric">R² 0.90</span> on two unseen months, with <span class="metric">~30%</span> lower error than my first network, and predicts surge within about ±0.05x.</p></div>
+            <div><h4>Ability gained</h4><p>Building, training and evaluating neural networks end to end, and reading time-based patterns in data without leaking the future into training.</p></div>
+          </div>
+          <p class="note">Trained on a realistic simulated dataset; the notebook explains how to plug in real trip records.</p>
+          <div class="project-links">
+            <a href="https://github.com/patelsakshi0604/smart-ride-prediction" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            <a href="assets/reports/smart-ride-prediction-report.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Report (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-media"><img src="assets/img/movie-similarity.jpg" alt="Heatmap of movie-to-movie similarity learned from user ratings" loading="lazy"></div>
+        <div>
+          <span class="project-type">Academic project · Machine learning</span>
+          <h3>Movie Recommendation System</h3>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Scikit-learn</span><span class="chip">NumPy</span></div>
+          <div class="osa">
+            <div><h4>Objective</h4><p>Suggest movies a user is likely to enjoy, based only on how people have rated movies.</p></div>
+            <div><h4>What I did</h4><p>Built a sparse user-by-movie rating matrix, used cosine similarity for user-based and item-based collaborative filtering, and tested both against a popularity baseline on hidden ratings.</p></div>
+            <div><h4>Outcome</h4><p>Item-based filtering found <span class="metric">2.3×</span> more of the movies users actually liked than the popularity list, and <span class="metric">67%</span> of users got a hit in their top 10.</p></div>
+            <div><h4>Ability gained</h4><p>Similarity measures, recommender design, ranking metrics such as precision and recall, and working with sparse data.</p></div>
+          </div>
+          <p class="note">Real movie titles with simulated users and ratings; ready to run on the MovieLens dataset.</p>
+          <div class="project-links">
+            <a href="https://github.com/patelsakshi0604/movie-recommendation-system" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+            <a href="assets/reports/movie-recommendation-report.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Report (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-media"><img src="assets/img/llm-agent-graph.jpg" alt="Results page of the multi-agent support assistant showing the agent graph" loading="lazy"></div>
+        <div>
+          <span class="project-type">Industry and self-directed work · Agentic AI</span>
+          <h3>LLM Workflows and Agentic AI</h3>
+          <div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">n8n</span><span class="chip">RAG</span><span class="chip">FastAPI</span></div>
+          <div class="osa">
+            <div><h4>Objective</h4><p>Use large language models to automate multi-step tasks reliably, and know when to hand a task to a person.</p></div>
+            <div><h4>What I did</h4><p>Designed LLM-driven automations in n8n, built multi-agent systems with LangChain and LangGraph, and set up retrieval-augmented generation (RAG) pipelines over company documents.</p></div>
+            <div><h4>Outcome</h4><p>Working agent and RAG prototypes. In a support-assistant prototype, the agents handled <span class="metric">16 of 16</span> test questions correctly, including sending off-topic questions to a human.</p></div>
+            <div><h4>Ability gained</h4><p>Prompt and agent design, retrieval pipelines, guardrails, testing AI systems, and judging when an LLM is the right tool.</p></div>
+          </div>
+          <div class="project-links">
+            <a href="assets/reports/llm-agentic-workflows-report.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Results report (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-media">
+          <video controls preload="none" poster="assets/video/sharebite-demo.jpg" aria-label="ShareBite demo video">
+            <source src="assets/video/sharebite-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <span class="project-type">Academic project · Software engineering</span>
+          <h3>ShareBite: Food Waste Management System</h3>
+          <div class="chips"><span class="chip">PHP</span><span class="chip">MySQL / SQLite</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+          <div class="osa">
+            <div><h4>Objective</h4><p>Reduce food waste by connecting restaurants and hotels that have surplus food with community kitchens and people in need.</p></div>
+            <div><h4>What I did</h4><p>Designed the database and built separate donor and receiver dashboards: post food, request it, accept a request, and mark it collected.</p></div>
+            <div><h4>Outcome</h4><p>A complete donation workflow with live impact numbers, protected against common attacks with prepared statements, password hashing and CSRF tokens.</p></div>
+            <div><h4>Ability gained</h4><p>Requirements to working system, relational database design, role-based access control and secure web development.</p></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/patelsakshi0604/sharebite" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-media">
+          <video controls preload="none" poster="assets/video/e-connect-demo.jpg" aria-label="E-Connect demo video">
+            <source src="assets/video/e-connect-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <span class="project-type">Academic project · Web development</span>
+          <h3>E-Connect: Mentorship Platform</h3>
+          <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">React Router</span></div>
+          <div class="osa">
+            <div><h4>Objective</h4><p>Help students find mentors and industry leaders in fields such as tech, agriculture, music and medicine.</p></div>
+            <div><h4>What I did</h4><p>Built a responsive single-page app with mentor profiles, category filters, search, follow buttons, and sign-up and login forms with validation.</p></div>
+            <div><h4>Outcome</h4><p>A working front end with 15+ pages and routes, accessible forms and a mobile-friendly layout, ready to connect to a real backend.</p></div>
+            <div><h4>Ability gained</h4><p>Component-based design in React, state management with Context, routing, and building interfaces that work for every screen size.</p></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/patelsakshi0604/E-Connect" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="course-grid">
+        <div class="course reveal">
+          <span class="code">CSC 501</span>
+          <h4>Data models team project</h4>
+          <p>Designing and reporting on a relational data model for a dataset, as one of a team of three, with milestone reports and code shared on GitHub.</p>
+          <span class="status">In progress · Fall 2026</span>
+        </div>
+        <div class="course reveal">
+          <span class="code">ECE 503</span>
+          <h4>Handwritten digit classification</h4>
+          <p>Classifying MNIST handwritten digits with an optimization-based method in MATLAB, written up as a full technical report.</p>
+          <span class="status">In progress · Fall 2026</span>
+        </div>
+        <div class="course reveal">
+          <span class="code">CSC 546</span>
+          <h4>Simulation team project</h4>
+          <p>Building and analysing a simulation model of a real-world system with a teammate, based on the project set by the instructor.</p>
+          <span class="status">In progress · Fall 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== ARTIFACTS =============== -->
+  <section class="block" id="artifacts">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num">04 · Artifacts</span>
+        <h2>Evidence of my work</h2>
+        <p>Videos, screenshots, charts, reports and code from my projects. Each one notes the skill it shows. Click any image to enlarge it.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter artifacts">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="video" aria-pressed="false">Videos</button>
+        <button type="button" data-filter="screenshot" aria-pressed="false">Screenshots</button>
+        <button type="button" data-filter="chart" aria-pressed="false">Charts</button>
+        <button type="button" data-filter="report" aria-pressed="false">Reports</button>
+        <button type="button" data-filter="code" aria-pressed="false">Code</button>
+      </div>
+
+      <div class="gallery">
+        <!-- Videos -->
+        <figure class="artifact wide" data-type="video">
+          <div class="artifact-media"><span class="badge">Video · 30 s</span>
+            <video controls preload="none" poster="assets/video/sharebite-demo.jpg"><source src="assets/video/sharebite-demo.mp4" type="video/mp4">Your browser can't play this video.</video>
+          </div>
+          <figcaption class="artifact-body">
+            <h3>ShareBite walkthrough</h3>
+            <p>A donor posts food, a community kitchen requests it, and the donor accepts.</p>
+            <p class="shows"><b>Shows:</b> end-to-end system design and a complete user workflow.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="video">
+          <div class="artifact-media"><span class="badge">Video · 22 s</span>
+            <video controls preload="none" poster="assets/video/e-connect-demo.jpg"><source src="assets/video/e-connect-demo.mp4" type="video/mp4">Your browser can't play this video.</video>
+          </div>
+          <figcaption class="artifact-body">
+            <h3>E-Connect walkthrough</h3>
+            <p>Filtering mentors, following, searching and signing up.</p>
+            <p class="shows"><b>Shows:</b> React interface design and form validation.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Charts -->
+        <figure class="artifact" data-type="chart">
+          <div class="artifact-media"><span class="badge">Chart</span><button type="button" data-zoom><img src="assets/img/ride-model-comparison.jpg" alt="Bar chart comparing test error of five ride prediction models" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>Comparing five ride models</h3>
+            <p>Baselines against three neural network versions on unseen data.</p>
+            <p class="shows"><b>Shows:</b> fair model evaluation and iterative improvement.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="chart">
+          <div class="artifact-media"><span class="badge">Chart</span><button type="button" data-zoom><img src="assets/img/ride-demand-patterns.jpg" alt="Line chart and heatmap of ride demand by hour and day" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>Ride demand patterns</h3>
+            <p>Weekday rush hours against weekend late nights.</p>
+            <p class="shows"><b>Shows:</b> exploratory data analysis and visual storytelling.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="chart">
+          <div class="artifact-media"><span class="badge">Chart</span><button type="button" data-zoom><img src="assets/img/movie-model-comparison.jpg" alt="Bar charts of precision and recall for three recommendation models" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>Recommender accuracy</h3>
+            <p>Precision and recall at 10 for three approaches.</p>
+            <p class="shows"><b>Shows:</b> choosing the right metric for a ranking problem.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Screenshots -->
+        <figure class="artifact" data-type="screenshot">
+          <div class="artifact-media"><span class="badge">Screenshot</span><button type="button" data-zoom><img src="assets/img/sharebite-home.jpg" alt="ShareBite home page with food available right now" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>ShareBite home page</h3>
+            <p>Live stats and food available right now, read from the database.</p>
+            <p class="shows"><b>Shows:</b> audience-focused web design.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="screenshot">
+          <div class="artifact-media"><span class="badge">Screenshot</span><button type="button" data-zoom><img src="assets/img/sharebite-receiver.jpg" alt="ShareBite receiver dashboard with an accepted request" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>Receiver dashboard</h3>
+            <p>Pickup details appear only after the donor accepts.</p>
+            <p class="shows"><b>Shows:</b> role-based access and privacy by design.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="screenshot">
+          <div class="artifact-media"><span class="badge">Screenshot</span><button type="button" data-zoom><img src="assets/img/llm-conversations.jpg" alt="Example conversations with the multi-agent assistant, showing each agent step" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>AI agents at work</h3>
+            <p>Each step the agents took to answer a question, with sources.</p>
+            <p class="shows"><b>Shows:</b> transparent, testable AI systems.</p>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="screenshot">
+          <div class="artifact-media"><span class="badge">Screenshot</span><button type="button" data-zoom><img src="assets/img/econnect-mentors.jpg" alt="E-Connect mentors page with category filters" loading="lazy"></button></div>
+          <figcaption class="artifact-body">
+            <h3>E-Connect mentor directory</h3>
+            <p>Category filters and sorting on the mentors page.</p>
+            <p class="shows"><b>Shows:</b> reusable React components.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Reports -->
+        <figure class="artifact" data-type="report">
+          <div class="artifact-media"><span class="badge">PDF · 11 pages</span><a class="doc-thumb" href="assets/reports/smart-ride-prediction-report.pdf" target="_blank" rel="noopener"><img src="assets/img/smart-ride-prediction-report-cover.jpg" alt="First page of the Smart Ride Prediction report" loading="lazy"></a></div>
+          <figcaption class="artifact-body">
+            <h3>Smart Ride Prediction report</h3>
+            <p>Full notebook with code, results and conclusions.</p>
+            <p class="shows"><b>Shows:</b> technical writing and reproducible analysis.</p>
+            <a class="more" href="assets/reports/smart-ride-prediction-report.pdf" target="_blank" rel="noopener">Open report →</a>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="report">
+          <div class="artifact-media"><span class="badge">PDF · 9 pages</span><a class="doc-thumb" href="assets/reports/movie-recommendation-report.pdf" target="_blank" rel="noopener"><img src="assets/img/movie-recommendation-report-cover.jpg" alt="First page of the Movie Recommendation report" loading="lazy"></a></div>
+          <figcaption class="artifact-body">
+            <h3>Movie Recommendation report</h3>
+            <p>Method, evaluation and recommendations, step by step.</p>
+            <p class="shows"><b>Shows:</b> explaining machine learning clearly.</p>
+            <a class="more" href="assets/reports/movie-recommendation-report.pdf" target="_blank" rel="noopener">Open report →</a>
+          </figcaption>
+        </figure>
+        <figure class="artifact" data-type="report">
+          <div class="artifact-media"><span class="badge">PDF · 4 pages</span><a class="doc-thumb" href="assets/reports/llm-agentic-workflows-report.pdf" target="_blank" rel="noopener"><img src="assets/img/llm-agentic-workflows-report-cover.jpg" alt="First page of the Agentic AI results report" loading="lazy"></a></div>
+          <figcaption class="artifact-body">
+            <h3>Agentic AI results</h3>
+            <p>Agent graph, example conversations and evaluation.</p>
+            <p class="shows"><b>Shows:</b> measuring AI quality with test sets.</p>
+            <a class="more" href="assets/reports/llm-agentic-workflows-report.pdf" target="_blank" rel="noopener">Open report →</a>
+          </figcaption>
+        </figure>
+
+        <!-- Code -->
+        <figure class="artifact" data-type="code">
+          <div class="artifact-media"><span class="badge">Code</span><div class="code-cover" aria-hidden="true"><span class="c"># 4 public repositories</span><span><span class="k">git clone</span> <span class="s">smart-ride-prediction</span></span><span><span class="k">git clone</span> <span class="s">movie-recommendation-system</span></span><span><span class="k">git clone</span> <span class="s">E-Connect</span></span><span><span class="k">git clone</span> <span class="s">sharebite</span></span></div></div>
+          <figcaption class="artifact-body">
+            <h3>GitHub repositories</h3>
+            <p>Source code, documentation and setup guides for my projects.</p>
+            <p class="shows"><b>Shows:</b> version control and clear documentation.</p>
+            <a class="more" href="https://github.com/patelsakshi0604" target="_blank" rel="noopener">Visit my GitHub →</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== REFLECTION =============== -->
+  <section class="block alt" id="reflection">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="num">05 · Reflection</span>
+        <h2>What I learned, and how I learn</h2>
+      </div>
+
+      <div class="reflect-intro reveal">
+        <p>I learn best in a loop: build something, test it honestly, notice what went wrong, and change how I work next time. For each experience below, I use three questions: <strong>what happened</strong>, <strong>what it taught me</strong>, and <strong>what I will do next</strong>.</p>
+        <div class="cycle" aria-label="My learning cycle">
+          <div><b>What?</b><span>The experience and the problem I faced</span></div>
+          <div><b>So what?</b><span>Why it mattered and what I learned</span></div>
+          <div><b>Now what?</b><span>How I'll act differently</span></div>
+        </div>
+      </div>
+
+      <div class="reflections">
+        <article class="reflection reveal">
+          <span class="tag">Machine learning</span>
+          <h3>A model is only as honest as its test</h3>
+          <dl>
+            <dt>What happened</dt>
+            <dd>My first ride-demand network looked accurate, but I had not compared it with anything simple. When I added a "same hour last week" baseline and split the data by date instead of at random, I saw how much of the early accuracy was not real.</dd>
+            <dt>What I learned</dt>
+            <dd>Shuffling time-series data lets a model peek at the future. A fair split and a simple baseline are what make a result believable, and they guided every improvement after that.</dd>
+            <dt>What I'll do next</dt>
+            <dd>Start every ML project by defining the baseline and the evaluation split before choosing a model.</dd>
+          </dl>
+        </article>
+        <article class="reflection reveal">
+          <span class="tag">Software engineering</span>
+          <h3>Security is part of the feature</h3>
+          <dl>
+            <dt>What happened</dt>
+            <dd>The first version of ShareBite built database queries directly from what users typed into forms. It worked in a demo, but it was open to SQL injection and stored data in ways that were not safe.</dd>
+            <dt>What I learned</dt>
+            <dd>Rebuilding it with prepared statements, password hashing and access checks showed me that "working" and "ready for real users" are different milestones. Fixing security late cost more time than designing for it from the start.</dd>
+            <dt>What I'll do next</dt>
+            <dd>Treat input validation, authentication and permissions as part of the first design, and review every form with a security checklist.</dd>
+          </dl>
+        </article>
+        <article class="reflection reveal">
+          <span class="tag">Agentic AI</span>
+          <h3>Knowing when not to trust the AI</h3>
+          <dl>
+            <dt>What happened</dt>
+            <dd>While building LLM agents and RAG pipelines, I found that the system would confidently answer questions its documents never covered.</dd>
+            <dt>What I learned</dt>
+            <dd>Reliable AI needs guardrails: checking whether an answer is grounded in sources, routing sensitive requests to a person, and measuring behaviour with a fixed set of test questions instead of trying a few examples by hand.</dd>
+            <dt>What I'll do next</dt>
+            <dd>Design every AI workflow with a "hand it to a human" path and a test set from day one.</dd>
+          </dl>
+        </article>
+        <article class="reflection reveal">
+          <span class="tag">Leadership &amp; teamwork</span>
+          <h3>Coordinating people, not just code</h3>
+          <dl>
+            <dt>What happened</dt>
+            <dd>As a placement coordinator, I passed information between recruiters, faculty and many students. In my graduate team projects, I share deadlines and code with teammates through GitHub.</dd>
+            <dt>What I learned</dt>
+            <dd>Most problems in group work come from unclear expectations, not difficult tasks. Writing things down, confirming who owns what, and sharing progress early keeps a team calm and on time.</dd>
+            <dt>What I'll do next</dt>
+            <dd>Start each team project by agreeing on roles, a timeline and a shared repository, and check in briefly every week.</dd>
+          </dl>
+        </article>
+      </div>
+
+      <div class="growth reveal">
+        <div>
+          <h3>Where I'm heading</h3>
+          <p>Looking back at these experiences, the common thread is that I enjoy the full journey from raw data to a tool someone can use. These are my next steps.</p>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Deploy, not just build:</b> put a machine learning model behind an API and monitor it with real users.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Go deeper into agentic AI:</b> evaluate LLM agents more rigorously and learn how to make them cheaper and safer.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Gain Canadian work experience:</b> a co-op or internship in AI/ML engineering or software quality.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Keep learning in public:</b> share project write-ups on GitHub so others can learn from my mistakes too.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============== CONTACT =============== -->
+  <section class="block" id="contact">
+    <div class="container contact reveal">
+      <span class="eyebrow">06 · Contact</span>
+      <h2>Let's build something useful</h2>
+      <p>I'm open to co-op and internship roles in AI/ML and software development, and always happy to talk about data, agents or a project idea.</p>
+      <div class="btn-row">
+        <a class="btn btn-dark" href="mailto:patelsakshi0604@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>patelsakshi0604@gmail.com</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/sakshi-patel-912b93288" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a class="btn btn-line" href="https://github.com/patelsakshi0604" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year">2026</span> Sakshi Patel · Victoria, BC</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Enlarged image">
+  <button class="close" type="button" aria-label="Close">×</button>
+  <img src="" alt="">
+  <p></p>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
